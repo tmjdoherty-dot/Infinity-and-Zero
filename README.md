@@ -234,3 +234,7 @@ A web search found no earlier statement of the results in the second list. It wa
 6. L. M. Rotando, H. Korn, *The indeterminate form 0⁰*, Mathematics Magazine **50** (1977).
 7. C. Miller, *Exponentiation is hard to avoid*, Proceedings of the American Mathematical Society **122** (1994).
 8. J. A. Bergstra, *Division by zero: a survey of options*, [Transmathematica](https://transmathematica.org/index.php/journal/article/download/17/5/87) (2019).
+
+
+
+Text and figures licensed under CC BY 4.0.
